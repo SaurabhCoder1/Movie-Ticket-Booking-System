@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Online Movie Ticket Booking</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">MovieHouse</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#movie">Movies</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#service">service</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+    <!-- home -->
+    <section id="home">
+    <header class="hero-section">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Book Your Movie Tickets Online</h1>
+                <p>Experience the best movie ticket booking platform with easy navigation, instant confirmation, and exclusive offers.</p>
+            </div>
+        </div>
+    </header>
+  </section>
+  <!-- movie -->
+  <section id="movie">
+    <section class="movie-section">
+        <div class="container">
+            <input type="text" id="search-bar" placeholder="Search movies..." />
+            <div id="movies-container" class="movies-container"></div>
+            <p id="no-results" style="display:none; color:#ffd700; text-align:center; margin-top:1rem;">No movies available</p>
+        </div>
+    </section>
+  </section>
+  <!-- about -->
+  <section id="about">
+    <section class="about-section" id="about">
+        <div class="container">
+          <div class="about-content">
+            <div class="about-image">
+              <img src="https://img.freepik.com/free-vector/about-us-concept-illustration_114360-669.jpg" alt="About Movie Booking" />
+            </div>
+            <div class="about-text">
+              <h2>About MovieHouse</h2>
+              <p>
+                Welcome to <strong>MovieHouse</strong>, your ultimate destination for booking movie tickets online. Whether it's Hollywood blockbusters or Bollywood hits, we've got you covered. With a user-friendly interface, quick booking process, and secure payments, watching your favorite movies has never been easier!
+              </p>
+              <p>
+                Browse through the latest releases, choose your favorite seat, and enjoy exclusive offers and discounts. We ensure real-time seat availability, mobile-friendly experience, and smooth customer support to enhance your cinema journey.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+    <!-- service -->
+    <section id="service">
+      <section class="services-section" id="services">
+        <div class="container">
+          <h2 class="section-title">Our Services</h2>
+          <div class="services-wrapper">
+            <div class="service-card">
+              <i class="fas fa-chair service-icon"></i>
+              <h3>Easy Seat Selection</h3>
+              <p>Choose your favorite seat with our real-time seat availability map and enjoy your movie stress-free.</p>
+            </div>
+            <div class="service-card">
+              <i class="fas fa-lock service-icon"></i>
+              <h3>Secure Payment</h3>
+              <p>Multiple payment options with end-to-end encryption to keep your transactions safe and fast.</p>
+            </div>
+            <div class="service-card">
+              <i class="fas fa-film service-icon"></i>
+              <h3>Latest Movie Updates</h3>
+              <p>Stay updated with the latest releases, trailers, and exclusive content, all in one place.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+    <!-- contact -->
+    <section id="contact">
+      <section class="contact-section" id="contact">
+        <div class="container">
+          <h2 class="section-title">Contact Us</h2>
+          
+          <div class="contact-wrapper">
+            
+            <!-- Contact Details -->
+            <div class="contact-info">
+              <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <p>123 Movie Street, Uttar Pradesh, India</p>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <p>support@MovieHouse.com</p>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <p>+91 70115 59055</p>
+              </div>
+            </div>
+      
+            <!-- Contact Form -->
+            <form class="contact-form">
+              <input type="text" placeholder="Your Name" required>
+              <input type="email" placeholder="Your Email" required>
+              <textarea placeholder="Your Message" rows="4" required></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+      
+          <!-- Google Map -->
+          <div class="map-container">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3636432.7030037153!2d78.21882068691478!3d27.118389788454802!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39994e9f7b4a09d3%3A0xf6a5476d3617249d!2sUttar%20Pradesh!5e0!3m2!1sen!2sin!4v1759463789082!5m2!1sen!2sin" 
+              width="100%" 
+              height="350" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </section>
+    </section>
+      <footer class="footer">
+        <div class="footer-container">
+          <!-- Column 1: Logo & About -->
+          <div class="footer-column">
+            <h2 class="footer-logo">MovieHouse</h2>
+            <p class="footer-description">
+              Your one-stop platform for the latest movie bookings, seat selection, and reviews. Enjoy seamless online booking and entertainment at your fingertips.
+            </p>
+          </div>
+      
+          <!-- Column 2: Quick Links -->
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Our Services</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+      
+          <!-- Column 3: Contact Info -->
+          <div class="footer-column">
+            <h3>Contact</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 123 Movie Street, Mumbai, India</p>
+            <p><i class="fas fa-envelope"></i> support@MoviemHouse.com</p>
+            <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+      
+            <!-- Social Icons -->
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      
+        <div class="footer-bottom">
+          <p>&copy; 2025 MovieHouse. All rights reserved.</p>
+        </div>
+      </footer>
+    <script src="script.js"></script>
+    <script>
+    // Redirect to login.html if not logged in
+    if (!localStorage.getItem('loggedIn')) {
+        window.location.href = 'login.html';
+    }
+</script>
+</body>
+</html>
